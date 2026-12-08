@@ -154,11 +154,11 @@
   <a href="https://github.com/zohrehhabibidev/coderr-backend">💻 Source Code</a>
 </p>
 
-<h3 align="left">Join</h3>
+<h3 align="left">Join — Team Project</h3>
 
 <p align="left">
-  Frontend application developed with Angular
-  and TypeScript.
+  A task management application developed collaboratively
+  as a team project using Angular and TypeScript.
   <br><br>
   <a href="https://github.com/zohrehhabibidev/join">💻 Source Code</a>
 </p>
