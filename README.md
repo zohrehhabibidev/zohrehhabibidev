@@ -2,22 +2,23 @@
 <h2 align="left">Hi, I'm Zohreh 👋</h2>
 
 <p align="left">
-  💻 <strong>Python & Django Backend Developer | Full-Stack Background</strong>
+  💻 <strong>IT Professional | System Integration, Microsoft 365 & Software Development</strong>
   <br><br>
-  🌍 Based in Germany
+  📍 Based in Hamburg, Germany
   <br><br>
-  🚀 I build web applications and REST APIs using Python,
-  Django, Django REST Framework, Angular, and TypeScript.
+  💼 Professional background in IT system integration,
+  Microsoft 365 and SharePoint consulting.
   <br><br>
-  🎓 Developing my skills through hands-on projects
+  🎓 Currently completing a Full-Stack Development program
   at Developer Akademie.
   <br><br>
-  🎯 Focused on clean code, API design, authentication,
-  testing, and deployment.
+  🚀 Building web applications and REST APIs using Python,
+  Django, Django REST Framework, Angular, and TypeScript.
   <br><br>
-  💼 Interested in Junior Backend Developer opportunities.
+  ☁️ Interested in cloud technologies, IT infrastructure,
+  automation, and software development.
   <br><br>
-  ✨ <strong>Build • Learn • Share • Repeat</strong>
+  📜 Microsoft Certifications: AZ-900, MS-900, AI-900.
 </p>
 
 <h2 align="left">Tech Stack</h2>
@@ -33,17 +34,17 @@
 </div>
 
 <p align="left">
+  🔹 Python & Django
+  <br>
   🔹 Django REST Framework
   <br>
   🔹 REST API Design
   <br>
   🔹 Authentication & Permissions
   <br>
-  🔹 Django ORM & Database Models
+  🔹 Django ORM & Database Modeling
   <br>
   🔹 API Testing
-  <br>
-  🔹 Linux & Deployment
 </p>
 
 <h3 align="left">Frontend Development</h3>
@@ -59,8 +60,44 @@
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="48" alt="TypeScript" />
   <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="48" alt="Angular" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="48" alt="Angular" />
 </div>
+
+<p align="left">
+  🔹 HTML5, CSS3 & SCSS
+  <br>
+  🔹 JavaScript & TypeScript
+  <br>
+  🔹 Angular
+</p>
+
+<h3 align="left">Cloud & IT Infrastructure</h3>
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="48" alt="Microsoft Azure" />
+  <img width="14" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="48" alt="Linux" />
+  <img width="14" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="48" alt="Nginx" />
+  <img width="14" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" height="48" alt="PowerShell" />
+</div>
+
+<p align="left">
+  🔹 Microsoft 365 & SharePoint Online
+  <br>
+  🔹 Microsoft Azure & Entra ID
+  <br>
+  🔹 Virtualization with VMware ESXi
+  <br>
+  🔹 Networking & Server Infrastructure Fundamentals
+  <br>
+  🔹 Linux Deployment with Gunicorn, Supervisor & Nginx
+  <br>
+  🔹 Power Automate & Power Apps
+  <br>
+  🔹 PowerShell Fundamentals
+</p>
 
 <h3 align="left">Tools & Workflow</h3>
 
@@ -72,11 +109,14 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="48" alt="VS Code" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="48" alt="Postman" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="48" alt="Linux" />
 </div>
 
 <h2 align="left">Featured Projects</h2>
+
+<p align="left">
+  Selected development projects from my Full-Stack Development
+  training at Developer Akademie.
+</p>
 
 <h3 align="left">KanMind Backend</h3>
 
@@ -130,9 +170,9 @@
   <br>
   🧪 API Testing & Code Quality
   <br>
-  🐧 Linux, Server Configuration & Deployment
+  🐧 Linux & Application Deployment
   <br>
-  🚀 Building a professional developer portfolio
+  ⚙️ IT Automation & Cloud Technologies
 </p>
 
 <h2 align="left">Connect With Me</h2>
